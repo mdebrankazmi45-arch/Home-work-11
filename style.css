@@ -1,0 +1,21 @@
+nav .container-fluid a{
+   display: inline-block;
+  justify-content: center;
+}
+
+.row {
+   display: flex;
+   flex-wrap: wrap;
+}
+
+
+.row {
+   justify-content: center;
+   gap: 300px;
+}
+
+.row{
+    margin-top: 100px;
+}
+
+ 
